@@ -1,7 +1,9 @@
 # 表頭加入 Hash 編碼
 
+
+## 使用 Pre-request Script 脚本实现签名功能
+
 ```
-使用 Pre-request Script 脚本实现签名功能
 var hash = CryptoJS.HmacSHA256("Message", "secret");
 //var hashInBase64 = CryptoJS.enc.Base64.stringify(hash);
 var authorization = CryptoJS.enc.Hex.stringify(hash);
