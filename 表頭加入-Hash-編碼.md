@@ -59,4 +59,22 @@ function paddingLeft(str){
 }
 ```
 
+## Body 設定
+
+
+點擊 Body tab，選擇 raw 再選擇 JSON，下方區塊則輸入 Web Service 要求的 JSON 格式後點擊 Send 送出請求
+
+直接在 raw 裡面寫 json
+```
+{
+	"lang": "zh-TW",
+	"ver": "1.6.0.0000",
+	"serial": "3222C6D2-GYUA-7SBG-PQOD-O48F",
+	"uuid": "078BFBFF00100FA0-EF584D56-0D1A-BEE2-F681-963180F7CE90",
+	"upgrade_code": "",
+	"extra_info": ""
+}
+```
+
+
 
