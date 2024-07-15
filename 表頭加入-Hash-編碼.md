@@ -22,7 +22,7 @@ time = y + '-' + M + '-' + D
 //document.getElementById("demo").innerHTML = time ;
 
 // ApiKey
-var ApiKey = ‘d2e75496895956fa2a6090ee5e9b6b475a712d2aa41d409a9192d0793febd30d’;
+var ApiKey = ‘xxx-xxx’;
 
 // hash 編碼
 //<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/crypto-js.js"></script>
