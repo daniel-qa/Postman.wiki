@@ -76,5 +76,9 @@ function paddingLeft(str){
 }
 ```
 
-
+## Header 設定
+```
+Accept : application/json; charset=utf-8
+Content-Type:  application/json
+```
 
